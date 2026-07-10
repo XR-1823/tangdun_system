@@ -1,0 +1,182 @@
+groups:
+  # ====== 1. 基础设施（宿主机）告警 ======
+  - name: infrastructure
+    rules:
+      # CPU 使用率（分级）
+      - alert: 主机CPU使用率过高
+        expr: 100 - (avg by(instance) (irate(node_cpu_seconds_total{mode="idle"}[5m])) * 100) > 80
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "主机 {{ $labels.instance }} CPU 使用率超过 80%"
+      - alert: 主机CPU使用率严重
+        expr: 100 - (avg by(instance) (irate(node_cpu_seconds_total{mode="idle"}[5m])) * 100) > 90
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "主机 {{ $labels.instance }} CPU 使用率超过 90%"
+
+      # 内存使用率
+      - alert: 主机内存使用率过高
+        expr: (1 - (node_memory_MemAvailable_bytes / node_memory_MemTotal_bytes)) * 100 > 85
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "主机 {{ $labels.instance }} 内存使用率超过 85%"
+
+      # 磁盘使用率（分级）
+      - alert: 磁盘使用率过高
+        expr: (node_filesystem_size_bytes{fstype!="tmpfs"} - node_filesystem_free_bytes{fstype!="tmpfs"}) / node_filesystem_size_bytes{fstype!="tmpfs"} * 100 > 80
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "主机 {{ $labels.instance }} 磁盘 {{ $labels.mountpoint }} 使用率超过 80%"
+      - alert: 磁盘使用率严重
+        expr: (node_filesystem_size_bytes{fstype!="tmpfs"} - node_filesystem_free_bytes{fstype!="tmpfs"}) / node_filesystem_size_bytes{fstype!="tmpfs"} * 100 > 90
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "主机 {{ $labels.instance }} 磁盘 {{ $labels.mountpoint }} 使用率超过 90%"
+
+      # 系统负载（负载/核心数 > 2）
+      - alert: 系统负载过高
+        expr: node_load1 / count without(cpu, mode) (node_cpu_seconds_total{mode="idle"}) > 2
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "主机 {{ $labels.instance }} 1分钟负载/核心数超过 2"
+
+      # 文件描述符使用率
+      - alert: 文件描述符使用率过高
+        expr: node_filefd_allocated / node_filefd_maximum * 100 > 80
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "主机 {{ $labels.instance }} 文件描述符使用率超过 80%"
+
+      # 主机宕机（依靠 node_exporter up 指标）
+      - alert: 主机宕机
+        expr: up{job="node-exporter"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "主机 {{ $labels.instance }} 离线（node_exporter 不可达）"
+
+  # ====== 2. 业务容器告警 ======
+  - name: container_absolute
+    rules:
+      - alert: 容器CPU使用过高
+        expr: rate(container_cpu_usage_seconds_total{name="tangdun-web", container!=""}[5m]) * 100 > 80
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "容器 tangdun-web CPU 占用超过 0.8 核（当前 {{ $value | humanize }})"
+
+      - alert: 容器内存过高
+        expr: container_memory_working_set_bytes{name="tangdun-web", container!=""} > 524288000   # 500 MiB
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "容器 tangdun-web 内存使用超过 500 MiB（当前 {{ $value | humanize1024 }})"
+
+      - alert: 容器频繁重启
+        expr: rate(container_last_seen{name="tangdun-web"}[1h]) * 3600 > 3
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "容器 tangdun-web 在1小时内重启超过3次"
+
+      - alert: 容器OOM杀死
+        expr: increase(container_oom_events_total{name="tangdun-web"}[5m]) > 0
+        labels:
+          severity: critical
+        annotations:
+          summary: "容器 tangdun-web 发生 OOM Kill"
+
+  # ====== 3. MySQL 告警 ======
+  - name: mysql
+    rules:
+      - alert: MySQL实例宕机
+        expr: mysql_up{job="mysql-exporter"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "MySQL 实例 {{ $labels.instance }} 宕机"
+
+      - alert: MySQL连接数使用率过高
+        expr: mysql_global_status_threads_connected / mysql_global_variables_max_connections * 100 > 85
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "MySQL 连接数使用率超过 85% (当前 {{ $value }}%)"
+
+      - alert: MySQL慢查询激增
+        expr: rate(mysql_global_status_slow_queries[5m]) > 10   # 每分钟超过10个慢查询
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "MySQL 慢查询数激增 (当前速率 {{ $value }}/s)"
+
+      # 如果使用主从复制，可启用以下规则
+      # - alert: MySQL主从延迟
+      #   expr: mysql_slave_status_seconds_behind_master > 30
+      #   for: 1m
+      #   labels:
+      #     severity: critical
+      #   annotations:
+      #     summary: "MySQL 主从延迟超过 30 秒"
+
+  # ====== 4. Redis 告警 ======
+  - name: redis
+    rules:
+      - alert: Redis实例宕机
+        expr: redis_up{job="redis-exporter"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Redis 实例 {{ $labels.instance }} 宕机"
+
+      - alert: Redis内存使用率过高
+        expr: redis_memory_used_bytes > 268435456
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Redis 内存使用超过 256 MiB (当前 {{ $value | humanize1024 }})"
+      # 注意：如果 redis_memory_max_bytes 为 0（未设置最大内存），用绝对值替代：
+      # - alert: Redis内存过高
+      #   expr: redis_memory_used_bytes > 2147483648   # 超过 2GB
+      #   for: 5m
+      #   ...
+
+      - alert: Redis连接数使用率过高
+        expr: redis_connected_clients / redis_config_maxclients * 100 > 80
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Redis 连接数使用率超过 80%"
+
+      # 如果配置了持久化，可启用以下规则
+      # - alert: Redis持久化失败
+      #   expr: redis_rdb_last_save_status == 0 or redis_aof_last_rewrite_status == 0
+      #   for: 1m
+      #   labels:
+      #     severity: critical
+      #   annotations:
+      #     summary: "Redis 持久化操作失败"

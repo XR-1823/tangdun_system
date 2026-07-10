@@ -1,0 +1,116 @@
+networks:
+  monitor-net:
+    driver: bridge
+  # 引用业务栈已创建的外部网络，保证exporter能访问MySQL/Redis
+  tangdun-net:
+    external: true
+    name: tang_dun_system_tangdun-net
+
+services:
+  # 1. 宿主机指标采集：CPU/内存/磁盘/网络/负载
+  node-exporter:
+    image: prom/node-exporter:v1.8.2
+    container_name: node-exporter
+    restart: always
+    networks:
+      - monitor-net
+    volumes:
+      - /proc:/host/proc:ro
+      - /sys:/host/sys:ro
+      - /:/rootfs:ro
+    command:
+      - '--path.procfs=/host/proc'
+      - '--path.sysfs=/host/sys'
+      - '--path.rootfs=/rootfs'
+      - '--collector.filesystem.mount-points-exclude=^/(sys|proc|dev|host|etc)($$|/)'
+
+  # 2. 容器指标采集：每个容器的CPU/内存/IO/网络/重启次数
+  cadvisor:
+    image: gcr.io/cadvisor/cadvisor:v0.49.1
+    container_name: cadvisor
+    restart: always
+    networks:
+      - monitor-net
+    volumes:
+      - /:/rootfs:ro
+      - /var/run:/var/run:ro
+      - /sys:/sys:ro
+      - /var/lib/docker/:/var/lib/docker:ro
+
+  # 3. MySQL指标采集：连接数/慢查询/缓存命中率/表空间
+  mysql-exporter:
+    image: bitnami/mysqld-exporter:0.15.0
+    container_name: mysql-exporter
+    restart: always
+    networks:
+      - monitor-net
+      - tangdun-net
+    volumes:
+      - ./.my.cnf:/etc/mysqld-exporter.cnf:ro
+    entrypoint: ["/opt/bitnami/mysqld-exporter/bin/mysqld_exporter"]
+    command:
+      - "--config.my-cnf=/etc/mysqld-exporter.cnf"
+  # 4. Redis指标采集：Key数量/内存/命中率/持久化状态
+  redis-exporter:
+    image: bitnami/redis-exporter:1.58.0-debian-12-r4
+    container_name: redis-exporter
+    restart: always
+    networks:
+      - monitor-net
+      - tangdun-net
+    environment:
+      - REDIS_ADDR=redis://tangdun-redis:6379
+      - REDIS_PASSWORD=Redis@123456
+
+  # 5. Prometheus时序数据库：存储所有监控指标
+  prometheus:
+    image: prom/prometheus:v2.47.0
+    container_name: prometheus
+    restart: always
+    networks:
+      - monitor-net
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+      - ./rules.yml:/etc/prometheus/rules.yml
+      - prom-data:/prometheus
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+      - '--storage.tsdb.path=/prometheus'
+      - '--storage.tsdb.retention.time=7d'  # 数据保留7天，适配小服务器省内存
+      - '--storage.tsdb.max-block-duration=2h'
+    ports:
+      - "9090:9090"
+
+  # 6. Grafana可视化面板：展示监控大盘
+  grafana:
+    image: grafana/grafana:9.5.3
+    container_name: grafana
+    restart: always
+    networks:
+      - monitor-net
+    volumes:
+      - grafana-data:/var/lib/grafana
+    environment:
+      - GF_SECURITY_ADMIN_PASSWORD=Admin@123456
+      - GF_USERS_ALLOW_SIGN_UP=false
+    ports:
+      - "3000:3000"
+    depends_on:
+      - prometheus
+  #7.监控告警
+  alertmanager:
+    image: prom/alertmanager:v0.27.0
+    container_name: alertmanager
+    restart: always
+    networks:
+      - monitor-net
+    volumes:
+      - ./alertmanager.yml:/etc/alertmanager/alertmanager.yml
+    command:
+      - '--config.file=/etc/alertmanager/alertmanager.yml'
+      - '--storage.path=/alertmanager'
+
+# 持久化数据卷，容器重建不丢失监控数据和大盘配置
+volumes:
+  prom-data:
+  grafana-data:
