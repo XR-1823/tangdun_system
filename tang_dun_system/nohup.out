@@ -1,0 +1,1612 @@
+🔄 正在检查并创建数据库...
+⚠️ 创建数据库失败: No module named 'pymysql'
+Traceback (most recent call last):
+  File "/opt/tang_dun_system/run.py", line 31, in <module>
+    from flask_cors import CORS
+ModuleNotFoundError: No module named 'flask_cors'
+🔄 正在检查并创建数据库...
+✅ 数据库连接成功！
+🔄 开始注册蓝图...
+🔄 正在初始化api包...
+✅ 蓝图创建成功: auth, health, predict, ai_dialog, tracking
+⚠️ Redis连接失败，缓存功能已禁用: Authentication required.
+🔄 加载auth视图模块...
+✅ auth视图模块加载完成
+✅ 所有视图导入成功
+✅ api包初始化完成
+✅ API蓝图注册成功！
+✅ 数据库 tangdun_zhiyi 检查/创建完成
+✅ 成功导入app和db
+🔄 正在初始化数据库...
+🔄 导入模型...
+✅ 模型导入成功
+🔄 正在检查数据库表...
+✅ 数据库表检查/创建完成
+✅ 修改password字段长度为255成功
+🔄 正在初始化角色数据...
+✅ 角色数据已存在
+🔄 正在初始化建议模板...
+✅ 建议模板已存在
+✅ 数据库初始化完成！
+
+============================================================
+✅ 糖盾・智医 启动成功！
+============================================================
+📁 项目根目录: /opt/tang_dun_system
+📁 静态文件目录: /opt/tang_dun_system/static
+🌐 访问地址: http://127.0.0.1:5000
+🔧 调试模式: 开启
+🔄 CORS: 已启用
+============================================================
+
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.23.174.69:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 488-441-705
+127.0.0.1 - - [08/Jul/2026 17:58:58] "[36mGET / HTTP/1.0[0m" 304 -
+127.0.0.1 - - [08/Jul/2026 18:00:19] "[31m[1mGET /dns-query?dns=Z1kBAAABAAAAAAAAA3d3dwRiaW5nA2NvbQAAAQAB HTTP/1.0[0m" 405 -
+127.0.0.1 - - [08/Jul/2026 18:16:48] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [08/Jul/2026 18:17:08] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [08/Jul/2026 19:35:28] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [08/Jul/2026 19:38:33] "[31m[1mGET /login.asp HTTP/1.0[0m" 405 -
+127.0.0.1 - - [08/Jul/2026 19:55:47] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [08/Jul/2026 19:56:32] "[31m[1mGET /login HTTP/1.0[0m" 405 -
+127.0.0.1 - - [08/Jul/2026 20:00:11] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [08/Jul/2026 20:03:15] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [08/Jul/2026 20:06:38] "[31m[1mGET /webui/ HTTP/1.0[0m" 405 -
+127.0.0.1 - - [08/Jul/2026 20:10:22] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [08/Jul/2026 20:14:28] "[35m[1mGET /favicon.ico HTTP/1.0[0m" 204 -
+127.0.0.1 - - [08/Jul/2026 20:16:48] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [08/Jul/2026 20:29:58] "[31m[1mGET /.git/config HTTP/1.0[0m" 405 -
+127.0.0.1 - - [08/Jul/2026 20:52:40] "[31m[1mGET /auth1.js HTTP/1.0[0m" 405 -
+127.0.0.1 - - [08/Jul/2026 21:03:07] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [08/Jul/2026 21:03:08] "[31m[1mPOST / HTTP/1.0[0m" 405 -
+127.0.0.1 - - [08/Jul/2026 21:19:36] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [08/Jul/2026 21:31:22] "[35m[1mGET / HTTP/1.0[0m" 206 -
+127.0.0.1 - - [08/Jul/2026 21:31:22] "[35m[1mGET / HTTP/1.0[0m" 206 -
+127.0.0.1 - - [08/Jul/2026 22:38:16] "[31m[1mPROPFIND / HTTP/1.0[0m" 405 -
+127.0.0.1 - - [08/Jul/2026 23:10:35] "[31m[1mGET /owa/auth/logon.aspx HTTP/1.0[0m" 405 -
+127.0.0.1 - - [08/Jul/2026 23:40:45] "[31m[1mGET /robots.txt HTTP/1.0[0m" 405 -
+127.0.0.1 - - [08/Jul/2026 23:40:46] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [08/Jul/2026 23:44:28] "[35m[1mGET /favicon.ico HTTP/1.0[0m" 204 -
+127.0.0.1 - - [08/Jul/2026 23:49:42] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 00:23:24] "HEAD / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 00:23:26] "[31m[1mGET /RDWeb/ HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 00:36:40] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 01:25:55] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 01:32:00] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 01:33:42] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 02:06:27] "[31m[1mGET /_profiler/phpinfo HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:06:48] "[31m[1mGET /robots.txt HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:06:48] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 02:23:51] "[31m[1mPOST /hello.world?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:51] "[31m[1mGET /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:51] "[31m[1mGET /vendor/phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+🔄 正在检查并创建数据库...
+✅ 数据库连接成功！
+🔄 开始注册蓝图...
+🔄 正在初始化api包...
+✅ 蓝图创建成功: auth, health, predict, ai_dialog, tracking
+⚠️ Redis连接失败，缓存功能已禁用: Authentication required.
+🔄 加载auth视图模块...
+✅ auth视图模块加载完成
+✅ 所有视图导入成功
+✅ api包初始化完成
+✅ API蓝图注册成功！
+✅ 数据库 tangdun_zhiyi 检查/创建完成
+✅ 成功导入app和db
+🔄 正在初始化数据库...
+🔄 导入模型...
+✅ 模型导入成功
+🔄 正在检查数据库表...
+✅ 数据库表检查/创建完成
+✅ 修改password字段长度为255成功
+🔄 正在初始化角色数据...
+✅ 角色数据已存在
+🔄 正在初始化建议模板...
+✅ 建议模板已存在
+✅ 数据库初始化完成！
+
+============================================================
+✅ 糖盾・智医 启动成功！
+============================================================
+📁 项目根目录: /opt/tang_dun_system
+📁 静态文件目录: /opt/tang_dun_system/static
+🌐 访问地址: http://127.0.0.1:5000
+🔧 调试模式: 开启
+🔄 CORS: 已启用
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /dns-query
+📦 Headers: Origin=None
+📦 Query Params: {'dns': 'Z1kBAAABAAAAAAAAA3d3dwRiaW5nA2NvbQAAAQAB'}
+============================================================
+
+⚠️ 405错误: GET /dns-query
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /login.asp
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /login.asp
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /login
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /login
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /webui/
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /webui/
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /.git/config
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /.git/config
+
+============================================================
+📥 GET /auth1.js
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /auth1.js
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 POST /
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: POST /
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 PROPFIND /
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: PROPFIND /
+
+============================================================
+📥 GET /owa/auth/logon.aspx
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /owa/auth/logon.aspx
+
+============================================================
+📥 GET /robots.txt
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /robots.txt
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 HEAD /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /RDWeb/
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /RDWeb/
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /_profiler/phpinfo
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /_profiler/phpinfo
+
+============================================================
+📥 GET /robots.txt
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /robots.txt
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 POST /hello.world
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: POST /hello.world
+
+============================================================
+📥 GET /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
+
+============================================================
+127.0.0.1 - - [09/Jul/2026 02:23:51] "[31m[1mGET /vendor/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:51] "[31m[1mGET /vendor/phpunit/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:51] "[31m[1mGET /vendor/phpunit/phpunit/LICENSE/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:52] "[31m[1mGET /vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:52] "[31m[1mGET /phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:52] "[31m[1mGET /phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:52] "[31m[1mGET /phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:52] "[31m[1mGET /phpunit/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:52] "[31m[1mGET /lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:52] "[31m[1mGET /lib/phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:52] "[31m[1mGET /lib/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:52] "[31m[1mGET /lib/phpunit/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:52] "[31m[1mGET /lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:52] "[31m[1mGET /laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:52] "[31m[1mGET /www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:53] "[31m[1mGET /ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:53] "[31m[1mGET /yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:53] "[31m[1mGET /zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:53] "[31m[1mGET /ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:53] "[31m[1mGET /V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:53] "[31m[1mGET /tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:53] "[31m[1mGET /test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:53] "[31m[1mGET /testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:53] "[31m[1mGET /api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:53] "[31m[1mGET /demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:53] "[31m[1mGET /cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:54] "[31m[1mGET /crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:54] "[31m[1mGET /admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:54] "[31m[1mGET /backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+📥 GET /vendor/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /vendor/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /vendor/phpunit/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /vendor/phpunit/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /vendor/phpunit/phpunit/LICENSE/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /vendor/phpunit/phpunit/LICENSE/eval-stdin.php
+
+============================================================
+📥 GET /vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /phpunit/phpunit/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /phpunit/phpunit/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /phpunit/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /phpunit/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /lib/phpunit/phpunit/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /lib/phpunit/phpunit/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /lib/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /lib/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /lib/phpunit/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /lib/phpunit/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+127.0.0.1 - - [09/Jul/2026 02:23:54] "[31m[1mGET /blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:54] "[31m[1mGET /workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:54] "[31m[1mGET /panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:54] "[31m[1mGET /public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:54] "[31m[1mGET /apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:54] "[31m[1mGET /app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:55] "[31m[1mGET /index.php?s=/index/\\think\\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:55] "[31m[1mGET /public/index.php?s=/index/\\think\\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:55] "[31m[1mGET /index.php?lang=../../../../../../../../usr/local/lib/php/pearcmd&+config-create+/&/<?echo(md5("hi"));?>+/tmp/index1.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:55] "[31m[1mGET /index.php?lang=../../../../../../../../tmp/index1 HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:23:55] "[31m[1mGET /containers/json HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:27:42] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 02:27:44] "[35m[1mGET /favicon.ico HTTP/1.0[0m" 204 -
+127.0.0.1 - - [09/Jul/2026 02:40:48] "[31m[1mGET /dns-query?dns=M3oBAAABAAAAAAAAATEEb2RucwFtCmRuc21lYXN1cmUDdG9wAAABAAE HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:40:48] "[31m[1mPOST /dns-query HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:40:49] "[31m[1mGET /dns-query?name=1.odns.m.dnsmeasure.top&type=A HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:40:49] "[31m[1mGET /dns-query?dns=ZdIBAAABAAAAAAAAATEEb2RucwFtCmRuc21lYXN1cmUDdG9wAAABAAE HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:40:49] "[31m[1mPOST /dns-query HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:40:49] "[31m[1mGET /dns-query?name=1.odns.m.dnsmeasure.top&type=A HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:40:49] "[31m[1mGET /query?dns=j30BAAABAAAAAAAAATEEb2RucwFtCmRuc21lYXN1cmUDdG9wAAABAAE HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:40:50] "[31m[1mPOST /query HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:40:50] "[31m[1mGET /query?name=1.odns.m.dnsmeasure.top&type=A HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:40:50] "[31m[1mGET /query?dns=fc8BAAABAAAAAAAAATEEb2RucwFtCmRuc21lYXN1cmUDdG9wAAABAAE HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:40:50] "[31m[1mPOST /query HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:40:50] "[31m[1mGET /query?name=1.odns.m.dnsmeasure.top&type=A HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:40:51] "[31m[1mGET /resolve?dns=GxsBAAABAAAAAAAAATEEb2RucwFtCmRuc21lYXN1cmUDdG9wAAABAAE HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:40:51] "[31m[1mPOST /resolve HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:40:51] "[31m[1mGET /resolve?name=1.odns.m.dnsmeasure.top&type=A HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:40:51] "[31m[1mGET /resolve?dns=6ewBAAABAAAAAAAAATEEb2RucwFtCmRuc21lYXN1cmUDdG9wAAABAAE HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:40:52] "[31m[1mPOST /resolve HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:40:52] "[31m[1mGET /resolve?name=1.odns.m.dnsmeasure.top&type=A HTTP/1.0[0m" 405 -
+
+============================================================
+📥 GET /blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /index.php
+📦 Headers: Origin=None
+📦 Query Params: {'s': '/index/\\think\\app/invokefunction', 'function': 'call_user_func_array', 'vars[0]': 'md5', 'vars[1][]': 'Hello'}
+============================================================
+
+⚠️ 405错误: GET /index.php
+
+============================================================
+📥 GET /public/index.php
+📦 Headers: Origin=None
+📦 Query Params: {'s': '/index/\\think\\app/invokefunction', 'function': 'call_user_func_array', 'vars[0]': 'md5', 'vars[1][]': 'Hello'}
+============================================================
+
+⚠️ 405错误: GET /public/index.php
+
+============================================================
+📥 GET /index.php
+📦 Headers: Origin=None
+📦 Query Params: {'lang': '../../../../../../../../usr/local/lib/php/pearcmd', ' config-create /': '', '/<?echo(md5("hi"));?> /tmp/index1.php': ''}
+============================================================
+
+⚠️ 405错误: GET /index.php
+
+============================================================
+📥 GET /index.php
+📦 Headers: Origin=None
+📦 Query Params: {'lang': '../../../../../../../../tmp/index1'}
+============================================================
+
+⚠️ 405错误: GET /index.php
+
+============================================================
+📥 GET /containers/json
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /containers/json
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /dns-query
+📦 Headers: Origin=None
+📦 Query Params: {'dns': 'M3oBAAABAAAAAAAAATEEb2RucwFtCmRuc21lYXN1cmUDdG9wAAABAAE'}
+============================================================
+
+⚠️ 405错误: GET /dns-query
+
+============================================================
+📥 POST /dns-query
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: POST /dns-query
+
+============================================================
+📥 GET /dns-query
+📦 Headers: Origin=None
+📦 Query Params: {'name': '1.odns.m.dnsmeasure.top', 'type': 'A'}
+============================================================
+
+⚠️ 405错误: GET /dns-query
+
+============================================================
+📥 GET /dns-query
+📦 Headers: Origin=None
+📦 Query Params: {'dns': 'ZdIBAAABAAAAAAAAATEEb2RucwFtCmRuc21lYXN1cmUDdG9wAAABAAE'}
+============================================================
+
+⚠️ 405错误: GET /dns-query
+
+============================================================
+📥 POST /dns-query
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: POST /dns-query
+
+============================================================
+📥 GET /dns-query
+📦 Headers: Origin=None
+📦 Query Params: {'name': '1.odns.m.dnsmeasure.top', 'type': 'A'}
+============================================================
+
+⚠️ 405错误: GET /dns-query
+
+============================================================
+📥 GET /query
+📦 Headers: Origin=None
+📦 Query Params: {'dns': 'j30BAAABAAAAAAAAATEEb2RucwFtCmRuc21lYXN1cmUDdG9wAAABAAE'}
+============================================================
+
+⚠️ 405错误: GET /query
+
+============================================================
+📥 POST /query
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: POST /query
+
+============================================================
+📥 GET /query
+📦 Headers: Origin=None
+📦 Query Params: {'name': '1.odns.m.dnsmeasure.top', 'type': 'A'}
+============================================================
+
+⚠️ 405错误: GET /query
+
+============================================================
+📥 GET /query
+📦 Headers: Origin=None
+📦 Query Params: {'dns': 'fc8BAAABAAAAAAAAATEEb2RucwFtCmRuc21lYXN1cmUDdG9wAAABAAE'}
+============================================================
+
+⚠️ 405错误: GET /query
+
+============================================================
+📥 POST /query
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: POST /query
+
+============================================================
+📥 GET /query
+📦 Headers: Origin=None
+📦 Query Params: {'name': '1.odns.m.dnsmeasure.top', 'type': 'A'}
+============================================================
+
+⚠️ 405错误: GET /query
+
+============================================================
+📥 GET /resolve
+📦 Headers: Origin=None
+📦 Query Params: {'dns': 'GxsBAAABAAAAAAAAATEEb2RucwFtCmRuc21lYXN1cmUDdG9wAAABAAE'}
+============================================================
+
+⚠️ 405错误: GET /resolve
+
+============================================================
+📥 POST /resolve
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: POST /resolve
+
+============================================================
+📥 GET /resolve
+📦 Headers: Origin=None
+📦 Query Params: {'name': '1.odns.m.dnsmeasure.top', 'type': 'A'}
+============================================================
+
+⚠️ 405错误: GET /resolve
+
+============================================================
+📥 GET /resolve
+📦 Headers: Origin=None
+📦 Query Params: {'dns': '6ewBAAABAAAAAAAAATEEb2RucwFtCmRuc21lYXN1cmUDdG9wAAABAAE'}
+============================================================
+
+⚠️ 405错误: GET /resolve
+
+============================================================
+📥 POST /resolve
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: POST /resolve
+
+============================================================
+📥 GET /resolve
+📦 Headers: Origin=None
+📦 Query Params: {'name': '1.odns.m.dnsmeasure.top', 'type': 'A'}
+============================================================
+
+⚠️ 405错误: GET /resolve
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+127.0.0.1 - - [09/Jul/2026 02:40:52] "GET /?dns=ZEQBAAABAAAAAAAAATEEb2RucwFtCmRuc21lYXN1cmUDdG9wAAABAAE HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 02:40:53] "[31m[1mPOST / HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:40:53] "GET /?name=1.odns.m.dnsmeasure.top&type=A HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 02:40:54] "GET /?dns=ZCMBAAABAAAAAAAAATEEb2RucwFtCmRuc21lYXN1cmUDdG9wAAABAAE HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 02:40:55] "[31m[1mPOST / HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 02:40:55] "GET /?name=1.odns.m.dnsmeasure.top&type=A HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:04:27] "[31m[1mGET /version HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 03:11:54] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:16:34] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:16:42] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:16:42] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:16:52] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:17:16] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:17:18] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:17:21] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:25:39] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:25:50] "[35m[1mGET /favicon.ico HTTP/1.0[0m" 204 -
+127.0.0.1 - - [09/Jul/2026 03:26:29] "[31m[1mGET /sitemap.xml HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 03:26:59] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:38:28] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:38:28] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:38:29] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:38:29] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:38:29] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:38:29] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:38:29] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:38:29] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:40:19] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 03:54:24] "[31m[1mGET /dO9p HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 03:54:28] "[31m[1mGET /PZIj HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 03:54:30] "[31m[1mGET /aab8 HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 03:54:31] "[31m[1mGET /jquery-3.3.1.slim.min.js HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 03:54:35] "[31m[1mGET /aab9 HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 03:54:37] "[31m[1mGET /jquery-3.3.2.slim.min.js HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 04:10:49] "[31m[1mPROPFIND / HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 04:28:07] "[31m[1mGET /Dr0v HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 04:29:12] "[31m[1mGET /actuator/heapdump HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 04:29:12] "[31m[1mGET /actuator/env HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 06:49:35] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 07:46:34] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 07:49:02] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 08:05:16] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 08:12:54] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 08:18:17] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 08:18:18] "[35m[1mGET /favicon.ico HTTP/1.0[0m" 204 -
+127.0.0.1 - - [09/Jul/2026 08:18:28] "[31m[1mGET /wiki HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 08:41:18] "[31m[1mGET /actuator/health HTTP/1.0[0m" 405 -
+📦 Query Params: {'dns': 'ZEQBAAABAAAAAAAAATEEb2RucwFtCmRuc21lYXN1cmUDdG9wAAABAAE'}
+============================================================
+
+
+============================================================
+📥 POST /
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: POST /
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+📦 Query Params: {'name': '1.odns.m.dnsmeasure.top', 'type': 'A'}
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+📦 Query Params: {'dns': 'ZCMBAAABAAAAAAAAATEEb2RucwFtCmRuc21lYXN1cmUDdG9wAAABAAE'}
+============================================================
+
+
+============================================================
+📥 POST /
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: POST /
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+📦 Query Params: {'name': '1.odns.m.dnsmeasure.top', 'type': 'A'}
+============================================================
+
+
+============================================================
+📥 GET /version
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /version
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /sitemap.xml
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /sitemap.xml
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /dO9p
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /dO9p
+
+============================================================
+📥 GET /PZIj
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /PZIj
+
+============================================================
+📥 GET /aab8
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /aab8
+
+============================================================
+📥 GET /jquery-3.3.1.slim.min.js
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /jquery-3.3.1.slim.min.js
+
+============================================================
+📥 GET /aab9
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /aab9
+
+============================================================
+📥 GET /jquery-3.3.2.slim.min.js
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /jquery-3.3.2.slim.min.js
+
+============================================================
+📥 PROPFIND /
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: PROPFIND /
+
+============================================================
+📥 GET /Dr0v
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /Dr0v
+
+============================================================
+📥 GET /actuator/heapdump
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /actuator/heapdump
+
+============================================================
+📥 GET /actuator/env
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /actuator/env
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /wiki
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /wiki
+
+============================================================
+📥 GET /actuator/health
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /actuator/health
+
+============================================================
+📥 GET /127.0.0.1 - - [09/Jul/2026 09:00:06] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 09:58:31] "[31m[1mPOST /hello.world?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mPOST /?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /vendor/phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /vendor/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /vendor/phpunit/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /vendor/phpunit/phpunit/LICENSE/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /phpunit/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /lib/phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /lib/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /lib/phpunit/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:32] "[31m[1mGET /zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 POST /hello.world
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: POST /hello.world
+
+============================================================
+📥 POST /
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: POST /
+
+============================================================
+📥 GET /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /vendor/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /vendor/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /vendor/phpunit/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /vendor/phpunit/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /vendor/phpunit/phpunit/LICENSE/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /vendor/phpunit/phpunit/LICENSE/eval-stdin.php
+
+============================================================
+📥 GET /vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /phpunit/phpunit/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /phpunit/phpunit/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /phpunit/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /phpunit/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /lib/phpunit/phpunit/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /lib/phpunit/phpunit/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /lib/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /lib/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /lib/phpunit/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /lib/phpunit/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /index.php?s=/index/\\think\\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /public/index.php?s=/index/\\think\\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:33] "[31m[1mGET /index.php?lang=../../../../../../../../usr/local/lib/php/pearcmd&+config-create+/&/<?echo(md5("hi"));?>+/tmp/index1.php HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:34] "[31m[1mGET /index.php?lang=../../../../../../../../tmp/index1 HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 09:58:34] "[31m[1mGET /containers/json HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 10:11:32] "[31m[1mGET /dns-query?dns=Z1kBAAABAAAAAAAAA3d3dwRiaW5nA2NvbQAAAQAB HTTP/1.0[0m" 405 -
+127.0.0.1 - - [09/Jul/2026 10:33:27] "[36mGET / HTTP/1.0[0m" 304 -
+127.0.0.1 - - [09/Jul/2026 10:33:27] "[31m[1mGET /api/ai/logs?user_id=1 HTTP/1.0[0m" 401 -
+127.0.0.1 - - [09/Jul/2026 10:33:27] "[31m[1mGET /api/auth/profile/1 HTTP/1.0[0m" 401 -
+127.0.0.1 - - [09/Jul/2026 10:33:29] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 10:33:31] "[36mGET / HTTP/1.0[0m" 304 -
+127.0.0.1 - - [09/Jul/2026 10:35:25] "GET / HTTP/1.0" 200 -
+127.0.0.1 - - [09/Jul/2026 10:35:30] "[35m[1mGET /favicon.ico HTTP/1.0[0m" 204 -
+127.0.0.1 - - [09/Jul/2026 11:01:08] "GET / HTTP/1.0" 200 -
+📥 GET /cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+
+============================================================
+📥 GET /index.php
+📦 Headers: Origin=None
+📦 Query Params: {'s': '/index/\\think\\app/invokefunction', 'function': 'call_user_func_array', 'vars[0]': 'md5', 'vars[1][]': 'Hello'}
+============================================================
+
+⚠️ 405错误: GET /index.php
+
+============================================================
+📥 GET /public/index.php
+📦 Headers: Origin=None
+📦 Query Params: {'s': '/index/\\think\\app/invokefunction', 'function': 'call_user_func_array', 'vars[0]': 'md5', 'vars[1][]': 'Hello'}
+============================================================
+
+⚠️ 405错误: GET /public/index.php
+
+============================================================
+📥 GET /index.php
+📦 Headers: Origin=None
+📦 Query Params: {'lang': '../../../../../../../../usr/local/lib/php/pearcmd', ' config-create /': '', '/<?echo(md5("hi"));?> /tmp/index1.php': ''}
+============================================================
+
+⚠️ 405错误: GET /index.php
+
+============================================================
+📥 GET /index.php
+📦 Headers: Origin=None
+📦 Query Params: {'lang': '../../../../../../../../tmp/index1'}
+============================================================
+
+⚠️ 405错误: GET /index.php
+
+============================================================
+📥 GET /containers/json
+📦 Headers: Origin=None
+============================================================
+
+⚠️ 405错误: GET /containers/json
+
+============================================================
+📥 GET /dns-query
+📦 Headers: Origin=None
+📦 Query Params: {'dns': 'Z1kBAAABAAAAAAAAA3d3dwRiaW5nA2NvbQAAAQAB'}
+============================================================
+
+⚠️ 405错误: GET /dns-query
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /api/ai/logs
+📦 Headers: Origin=None
+📦 Query Params: {'user_id': '1'}
+============================================================
+
+
+============================================================
+📥 GET /api/auth/profile/1
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+
+
+============================================================
+📥 GET /
+📦 Headers: Origin=None
+============================================================
+

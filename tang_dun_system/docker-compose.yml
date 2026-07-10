@@ -1,0 +1,75 @@
+version: '1.0'
+
+networks:
+  tangdun-net:
+    driver: bridge
+
+services:
+  # 1. 糖盾系统后端服务
+  tangdun-web:
+    build: .
+    container_name: tangdun-web
+    restart: always
+    networks:
+      - tangdun-net
+    environment:
+      - TZ=Asia/Shanghai
+    depends_on:
+      - tangdun-mysql
+      - tangdun-redis
+
+  # 2. MySQL 8.0.46（适配你的库名、用户、密码）
+  tangdun-mysql:
+    image: mysql:8.0.45
+    container_name: tangdun-mysql
+    restart: always
+    user: "115:121"
+    networks:
+      - tangdun-net
+    environment:
+      - TZ=Asia/Shanghai
+      - MYSQL_ROOT_PASSWORD=123456
+      # 自动创建你代码里的业务库和业务用户
+      - MYSQL_DATABASE=tangdun_zhiyi
+      - MYSQL_USER=app_user
+      - MYSQL_PASSWORD=123456
+    volumes:
+      - /var/lib/mysql:/var/lib/mysql
+    # ports:
+    #   - "127.0.0.1:3306:3306"
+
+  # 3. Redis 6.0.16（适配你代码里的密码）
+  tangdun-redis:
+    image: redis:latest
+    container_name: tangdun-redis
+    restart: always
+    user: "116:122"
+    networks:
+      - tangdun-net
+    environment:
+      - TZ=Asia/Shanghai
+    volumes:
+      - /var/lib/redis:/data
+    # 开启AOF + 设置密码，和你代码里的 Redis@123456 完全对应
+    command: redis-server --appendonly yes --requirepass Redis@123456
+    # ports:
+    #   - "127.0.0.1:6379:6379"
+
+  # 4. Nginx 反向网关
+  tangdun-nginx:
+    image: nginx:1.18.0
+    container_name: tangdun-nginx
+    restart: always
+    networks:
+      - tangdun-net
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      - TZ=Asia/Shanghai
+    volumes:
+      - /etc/nginx/sites-available/tangdun.conf:/etc/nginx/conf.d/tangdun.conf
+      - /etc/nginx/ssl/:/etc/nginx/ssl
+      - /var/log/nginx:/var/log/nginx
+    depends_on:
+      - tangdun-web
